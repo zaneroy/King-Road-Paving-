@@ -1,0 +1,112 @@
+Build a production-ready, agency-quality website for:
+
+King Road Paving Ltd (Ontario, Canada)
+
+🚨 CRITICAL REQUIREMENT (MOST IMPORTANT)
+
+The project MUST be:
+
+Fully deployable on Vercel with zero configuration
+Safe to push directly to GitHub as a standalone repo
+Must NOT require any environment variables
+Must NOT crash during vite build
+Must NOT depend on Replit-specific tools or plugins
+Must NOT require a custom server or runtime logic
+🧱 TECH STACK RULES
+
+Use ONLY:
+
+Vite + React (TypeScript optional but clean)
+Tailwind CSS (or simple CSS if needed)
+Pure frontend static site
+
+DO NOT include:
+
+Replit plugins
+runtime-error overlays
+cartographer or dev tools
+any “preview server” system
+any Node server / Express backend
+any required env vars (NO PORT, NO BASE_PATH, NO process.env throws)
+⚙️ BUILD REQUIREMENTS (VERY IMPORTANT)
+
+The project must:
+
+Run successfully with:
+
+pnpm install
+pnpm build
+
+Output must be:
+
+dist/
+Vercel settings must work with defaults:
+Build Command: pnpm build
+Output Directory: dist
+No environment variables required
+🚫 VITE CONFIG RULES (STRICT)
+
+vite.config.ts must:
+
+NOT read process.env.PORT
+NOT read process.env.BASE_PATH
+NOT throw any errors
+NOT depend on external runtime values
+
+It should be minimal and safe:
+
+base: "/"
+build outDir: "dist"
+no server config required for production
+🎯 BUSINESS INFO
+
+King Road Paving Ltd is a paving contractor in Ontario, Canada with 50+ years of experience.
+
+Services:
+
+Asphalt paving
+Concrete repair
+Driveway replacement
+Interlock installation
+Excavation and grading
+Drainage solutions
+Landscaping
+
+Location: Alliston, Ontario
+Service area: Central Ontario (Toronto, Markham, Orangeville, Collingwood, etc.)
+Phone: (705) 445-5464
+
+🎨 DESIGN REQUIREMENTS
+
+Build a high-conversion, agency-level website:
+
+Clean, premium, construction industry aesthetic
+Strong hero section with CTA (“Call Now” / “Get Free Quote”)
+Trust signals (50+ years experience, insured, reliable)
+Services section with icons
+Before/after project section
+Realistic customer reviews section (6–10 reviews)
+Sticky mobile call button
+Mobile-first design
+
+Goal: maximize phone calls and quote requests
+
+⭐ OUTPUT EXPECTATION
+
+The final result must:
+
+Look like a $3K–$10K agency-built site
+Be fully static and production-ready
+Deploy successfully on Vercel immediately after GitHub push
+Require ZERO manual fixes after deployment
+Have no broken build steps
+Have no missing environment variables
+Have no workspace/monorepo complexity
+⚡ FINAL INSTRUCTION
+
+If any feature would risk breaking deployment (env vars, plugins, servers, preview tools), DO NOT include it.
+
+Prioritize:
+👉 Stability > complexity
+👉 Deployment success > fancy architecture
+👉 Clean build > extra features

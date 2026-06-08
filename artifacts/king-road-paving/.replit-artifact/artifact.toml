@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "King Road Paving Ltd"
+version = "1.0.0"
+id = "artifacts/king-road-paving"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20892
+
+[services.development]
+run = "pnpm --filter @workspace/king-road-paving run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/king-road-paving", "run", "build" ]
+publicDir = "artifacts/king-road-paving/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20892"
+BASE_PATH = "/"

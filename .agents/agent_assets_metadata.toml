@@ -1,0 +1,32 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "HeD3znTbmxOxO40B86gPG"
+uri = "file://artifacts/king-road-paving/public/hero-driveway.jpg"
+type = "image"
+title = "freshly paved smooth dark asphalt residential driveway high quality daylight"
+
+[[outputs]]
+id = "ecSJkA5wCsrQTwOxXSrSQ"
+uri = "file://artifacts/king-road-paving/public/project-2.jpg"
+type = "image"
+title = "commercial parking lot with fresh black asphalt and white parking lines daylight"
+
+[[outputs]]
+id = "czatpBJsmyQOEa2AcRSpK"
+uri = "file://artifacts/king-road-paving/public/project-3.jpg"
+type = "image"
+title = "interlock stone patio masonry paving daytime"
+
+[[outputs]]
+id = "Jp6TpJd0wBQ2dEGU9toGA"
+uri = "file://artifacts/king-road-paving/public/project-4.jpg"
+type = "image"
+title = "large asphalt driveway replacement neat edges high quality professional photography"
+
+[[outputs]]
+id = "1Hwwg_9Xd7T9uMHn-dntC"
+uri = "file://artifacts/king-road-paving/public/project-5.jpg"
+type = "image"
+title = "excavator grading dirt construction site"
