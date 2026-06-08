@@ -1,5 +1,12 @@
 import { motion } from "framer-motion";
 import { Link } from "wouter";
+import img1 from "@assets/image_1780947890490.png";
+import img2 from "@assets/image_1780947903457.png";
+import img3 from "@assets/image_1780947911594.png";
+import img4 from "@assets/image_1780947920606.png";
+import img5 from "@assets/image_1780947931308.png";
+import img6 from "@assets/image_1780947942309.png";
+import img7 from "@assets/image_1780947952382.png";
 import { 
   Phone, 
   MapPin, 
@@ -225,13 +232,9 @@ function About() {
           <div className="relative">
             <div className="absolute -inset-4 bg-primary/10 rounded-2xl -z-10" />
             <img 
-              src="/project-4.jpg" 
+              src={img2}
               alt="King Road Paving Crew at work" 
               className="rounded-xl shadow-2xl w-full h-[500px] object-cover"
-              onError={(e) => {
-                // Fallback if image fails to load
-                e.currentTarget.src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='500' viewBox='0 0 800 500'%3E%3Crect width='800' height='500' fill='%23e2e8f0'/%3E%3Ctext x='400' y='250' font-family='sans-serif' font-size='24' fill='%2364748b' text-anchor='middle' alignment-baseline='middle'%3EPaving Crew%3C/text%3E%3C/svg%3E";
-              }}
             />
             <div className="absolute -bottom-8 -right-8 bg-secondary text-white p-8 rounded-xl shadow-xl max-w-xs hidden md:block">
               <p className="text-5xl font-black text-primary mb-2">50+</p>
@@ -268,14 +271,18 @@ function About() {
   );
 }
 
+const galleryImages = [
+  { src: img1, label: "Freshly Paved Asphalt Driveway" },
+  { src: img2, label: "Crew Preparing the Surface" },
+  { src: img3, label: "Before — Gravel Driveway Ready for Paving" },
+  { src: img4, label: "Asphalt & Interlock Combination Driveway" },
+  { src: img5, label: "Residential Asphalt Lane" },
+  { src: img6, label: "New Driveway Apron Installation" },
+  { src: img7, label: "Before — Interlock & Gravel Base" },
+];
+
 function Gallery() {
-  const images = [
-    "/hero-driveway.jpg",
-    "/project-2.jpg",
-    "/project-3.jpg",
-    "/project-4.jpg",
-    "/project-5.jpg"
-  ];
+  const images = galleryImages;
 
   return (
     <section id="projects" className="py-24 bg-secondary">
@@ -291,7 +298,7 @@ function Gallery() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {images.map((src, idx) => (
+          {images.map((item, idx) => (
             <motion.div 
               key={idx}
               initial={{ opacity: 0, scale: 0.95 }}
@@ -300,15 +307,12 @@ function Gallery() {
               className={`rounded-xl overflow-hidden shadow-lg group relative ${idx === 0 || idx === 3 ? "md:col-span-2 lg:col-span-2 aspect-video" : "aspect-square"}`}
             >
               <img 
-                src={src} 
-                alt={`Project ${idx + 1}`} 
+                src={item.src} 
+                alt={item.label}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                onError={(e) => {
-                  e.currentTarget.src = `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='600' viewBox='0 0 800 600'%3E%3Crect width='800' height='600' fill='%23334155'/%3E%3Ctext x='400' y='300' font-family='sans-serif' font-size='24' fill='%2394a3b8' text-anchor='middle' alignment-baseline='middle'%3EProject Image ${idx + 1}%3C/text%3E%3C/svg%3E`;
-                }}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
-                <p className="text-white font-bold text-lg">Quality Paving Work</p>
+                <p className="text-white font-bold text-lg">{item.label}</p>
               </div>
             </motion.div>
           ))}
@@ -431,7 +435,7 @@ function Contact() {
                   </div>
                   <div>
                     <p className="text-sm text-gray-400 font-semibold">Location</p>
-                    <p className="text-xl font-bold">Alliston, Ontario</p>
+                    <p className="text-xl font-bold">7795 ON-89, Alliston, ON L9R 1V1</p>
                   </div>
                 </div>
               </div>
@@ -534,7 +538,7 @@ function Footer() {
             <ul className="space-y-4 font-medium">
               <li className="flex items-start gap-3">
                 <MapPin size={20} className="text-primary shrink-0 mt-1" />
-                <span>Alliston, Ontario<br />Serving Central ON</span>
+                <span>7795 ON-89<br />Alliston, ON L9R 1V1</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone size={20} className="text-primary shrink-0" />
